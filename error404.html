@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Error 404 - Página no encontrada</title>
+  <link rel="icon" href="imagenes/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .error-container {
+      text-align: center;
+      padding: 60px 20px;
+      background-color: #fdfaf5;
+      max-width: 700px;
+      margin: 60px auto;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .error-container h1 {
+      font-size: 3rem;
+      font-family: 'Cinzel', serif;
+      color: #2e4a32;
+    }
+
+    .error-container p {
+      font-size: 1.2rem;
+      color: #2e4600;
+      margin-bottom: 25px;
+    }
+
+    /* Destello suave */
+    .error-container::before {
+      content: "";
+      position: absolute;
+      top: -150px;
+      left: -150px;
+      width: 300px;
+      height: 300px;
+      background: rgba(255, 255, 255, 0.3);
+      filter: blur(60px);
+      border-radius: 50%;
+      animation: shine 6s infinite ease-in-out;
+    }
+
+    @keyframes shine {
+      0% { transform: translate(-100px, -100px); }
+      50% { transform: translate(200px, 200px); }
+      100% { transform: translate(-100px, -100px); }
+    }
+
+    .btn-volver {
+      display: inline-block;
+      padding: 12px 25px;
+      background-color: #2e4a32;
+      color: #f4f1ea;
+      text-decoration: none;
+      border-radius: 8px;
+      font-family: 'Cinzel', serif;
+      transition: transform 0.3s ease, background-color 0.3s ease;
+    }
+
+    .btn-volver:hover {
+      background-color: #4d7253;
+      transform: scale(1.05);
+    }
+  </style>
+
+</head>
+<body>
+
+  <div class="error-container">
+    <h1>Error 404</h1>
+    <p>Esta página partió hacia los Puertos Grises y no pudo ser encontrada.</p>
+    <a href="index.html" class="btn-volver">Volver al Inicio</a>
+  </div>
+
+</body>
+</html>
